@@ -6,4 +6,4 @@ for i in range(len(l)):
         for k in range(j+1,len(l)):
             if l[i]+l[j]+l[k]==target:
                 result.append([l[i],l[j],l[k]])
-print(result)
+print(result)    
